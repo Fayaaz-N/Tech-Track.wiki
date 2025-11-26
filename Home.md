@@ -20,7 +20,7 @@ Deze wiki beschrijft:
 
 ## 📂 Wiki-structuur
 
-- [Overzicht & context](01_Overzicht.md)
+- [Overzicht & context](1_Overzicht.md)
 - [Onderzoeksvraag & concept](02_Onderzoeksvraag_en_concept.md)
 - [Data & RDW](03_Data_en_RDW.md)
 - [Architectuur & code-structuur](04_Architectuur.md)
