@@ -27,3 +27,5 @@ Deze wiki beschrijft:
 - [Visualisatiekeuzes](https://github.com/Fayaaz-N/Tech-Track/wiki/5.-Visualisatiekeuzes)
 - [Coding Standards & Werkwijze](https://github.com/Fayaaz-N/Tech-Track/wiki/6-Coding-Standards-&-Werkwijze)
 - [Onderzoek & Gebruik van AI](https://github.com/Fayaaz-N/Tech-Track/wiki/7.-Onderzoek-&-Gebruik-van-AI)
+- [Testing en feedback](https://github.com/Fayaaz-N/Tech-Track/wiki/8.-Testing-en-feedback)
+
