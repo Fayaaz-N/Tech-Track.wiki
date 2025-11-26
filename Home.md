@@ -20,10 +20,10 @@ Deze wiki beschrijft:
 
 ## 📂 Wiki-structuur
 
-- [Overzicht & context](1_Overzicht.md)
-- [Onderzoeksvraag & concept](02_Onderzoeksvraag_en_concept.md)
-- [Data & RDW](03_Data_en_RDW.md)
-- [Architectuur & code-structuur](04_Architectuur.md)
-- [Visualisatiekeuzes](05_Visualisatiekeuzes.md)
-- [Coding standards & development style](06_Coding_standards.md)
-- [Gebruik van AI](07_Gebruik_van_AI.md)
+- [Overzicht & context](https://github.com/Fayaaz-N/Tech-Track/wiki/1.-Overzicht)
+- [Onderzoeksvraag & concept](https://github.com/Fayaaz-N/Tech-Track/wiki/2.-Onderzoeksvraag-en-concept)
+- [Data & RDW](https://github.com/Fayaaz-N/Tech-Track/wiki/3.-Data-&-RDW)
+- [Architectuur & Code‐structuur](https://github.com/Fayaaz-N/Tech-Track/wiki/4.-Architectuur-&-Code%E2%80%90structuur)
+- [Visualisatiekeuzes](https://github.com/Fayaaz-N/Tech-Track/wiki/5.-Visualisatiekeuzes)
+- [Coding Standards & Werkwijze](https://github.com/Fayaaz-N/Tech-Track/wiki/6-Coding-Standards-&-Werkwijze)
+- [Onderzoek & Gebruik van AI](https://github.com/Fayaaz-N/Tech-Track/wiki/7.-Onderzoek-&-Gebruik-van-AI)
