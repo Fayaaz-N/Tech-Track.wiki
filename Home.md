@@ -28,4 +28,5 @@ Deze wiki beschrijft:
 - [Coding Standards & Werkwijze](https://github.com/Fayaaz-N/Tech-Track/wiki/6-Coding-Standards-&-Werkwijze)
 - [Onderzoek & Gebruik van AI](https://github.com/Fayaaz-N/Tech-Track/wiki/7.-Onderzoek-&-Gebruik-van-AI)
 - [Testing en feedback](https://github.com/Fayaaz-N/Tech-Track/wiki/8.-Testing-en-feedback)
+- [Methode SoQL](https://github.com/Fayaaz-N/Tech-Track/wiki/9-Methode-SoQL)
 
